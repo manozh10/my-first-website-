@@ -10,5 +10,5 @@ This is a basic website created using HTML, CSS, and JavaScript. It contains sim
 - contact.html - Contact page
 
 ## Author Information
-- Name: Kapil Mahara
-- Roll Number: 24
+- Name: Manoj Himalaya
+- Roll Number: 31
